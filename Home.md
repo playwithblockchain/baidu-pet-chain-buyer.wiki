@@ -1,5 +1,3 @@
-# 使用文档
-
 ## 安装插件
 ### 从Chrome商店地址安装
 
@@ -24,6 +22,8 @@ https://chrome.google.com/webstore/detail/%E7%99%BE%E5%BA%A6%E8%8E%B1%E8%8C%A8%E
 ## 低价买狗
 
 在打开的页面中的左侧点击【低价买狗】，当有低于配置的价格的狗狗时会弹验证码输入框，输完4位数验证码即会自动提交下单购买。
+
+![](https://wx4.sinaimg.cn/large/6853bcf1ly1foo14wzipbj21kw0i0n2l.jpg)
 
 ## 个性配置
 
