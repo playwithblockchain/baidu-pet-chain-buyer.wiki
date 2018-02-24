@@ -1,10 +1,10 @@
 ## 安装插件
-#### 从Chrome商店地址安装
+#### 方法一：从Chrome商店地址安装
 
 自备梯子，用PC电脑上的Chrome浏览器打开如下链接安装插件：
 https://chrome.google.com/webstore/detail/%E7%99%BE%E5%BA%A6%E8%8E%B1%E8%8C%A8%E7%8B%97/fgpcgbppajchcfdnphppkhkfhbpnmoji
 
-#### 加载源代码安装
+#### 方法二：加载源代码安装
 
 1. 使用git命令clone代码或直接下载 https://github.com/playwithblockchain/baidu-pet-chain-buyer/archive/master.zip 压缩包解压到本地目录
 1. 用PC电脑上的Chrome浏览器按下图所示打开扩展程序页面，加载已解压的扩展程序并启用：
